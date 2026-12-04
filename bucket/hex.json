@@ -1,0 +1,56 @@
+{
+    "version": "3.5.2",
+    "description": "Local voice dictation for Windows: hold a shortcut, speak, and Hex types it where your cursor is",
+    "homepage": "https://anoma.ly/hex/",
+    "license": "MIT",
+    "notes": "No speech model is bundled: run 'hex model install' after the first launch, or pick one in Settings. Settings, logs, and models are kept in %APPDATA%\\hex and %LOCALAPPDATA%\\hex. This is the portable build, so Hex's own updater stays inactive - upgrade with 'scoop update hex'.",
+    "architecture": {
+        "64bit": {
+            "url": [
+                "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-x64.exe#/Hex.exe",
+                "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-x64.com#/hex.com"
+            ],
+            "hash": [
+                "74ec6b4ee62f272198864d469d8af772de5f68a2e873639320c1321eac85db60",
+                "72d9174c330b25878bbc578466652025591876b9554e676d7fa471c513727516"
+            ]
+        },
+        "arm64": {
+            "url": [
+                "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-arm64.exe#/Hex.exe",
+                "https://github.com/anomalyco/hex/releases/download/v3.5.2/hex-3.5.2-windows-arm64.com#/hex.com"
+            ],
+            "hash": [
+                "23fb54e659b341ae51bf71305d7fb7d967a7d66d1549604520a7aed01918f5cc",
+                "c210e453a3ac414db54c3df32eabdc25ffc1cffffa298c44086fd7109c32ebe2"
+            ]
+        }
+    },
+    "bin": "hex.com",
+    "shortcuts": [
+        [
+            "Hex.exe",
+            "Hex",
+            "app"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/anomalyco/hex"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": [
+                    "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-x64.exe#/Hex.exe",
+                    "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-x64.com#/hex.com"
+                ]
+            },
+            "arm64": {
+                "url": [
+                    "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-arm64.exe#/Hex.exe",
+                    "https://github.com/anomalyco/hex/releases/download/v$version/hex-$version-windows-arm64.com#/hex.com"
+                ]
+            }
+        }
+    }
+}
