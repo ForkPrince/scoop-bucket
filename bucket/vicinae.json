@@ -1,5 +1,5 @@
 {
-    "version": "0.31.0",
+    "version": "0.31.2",
     "description": "A focused launcher for your desktop - native, fast, extensible",
     "homepage": "https://vicinae.com",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.0/vicinae-x64-portable.zip",
-            "hash": "b8f77e663e40ec297b785f15ab7c897479f4d3da6e800ee29b9a7f4fcdba70ba"
+            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.2/vicinae-x64-portable.zip",
+            "hash": "7ed0c787a83841f8a56c92bf20489125969ea1104065f1ed24294f75f6c9ffcc"
         },
         "arm64": {
-            "url": "https://github.com/ForkPrince/vicinae/releases/download/v0.31.0/vicinae-arm64-portable.zip",
-            "hash": "07e52c0f2a5c32f0baf00bcdb73a992f5ecb8d16d23d9b42e0b557a277121602"
+            "url": "https://github.com/ForkPrince/vicinae/releases/download/v0.31.2/vicinae-arm64-portable.zip",
+            "hash": "1b66119c883ab65237508d92ee08133a15b29830a282dff6e6120785ddaf7dc2"
         }
     },
     "bin": [
