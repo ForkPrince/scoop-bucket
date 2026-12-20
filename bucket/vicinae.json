@@ -4,7 +4,6 @@
     "homepage": "https://vicinae.com",
     "license": "GPL-3.0-only",
     "notes": [
-        "On arm64 the binaries are a community build from https://github.com/ForkPrince/vicinae/releases. They are unsigned, which disables Vicinae's built-in updater on that architecture, so use 'scoop update vicinae' instead.",
         "Extensions need a Node.js runtime, which Vicinae downloads from nodejs.org on first use into %LOCALAPPDATA%\\vicinae\\data\\node."
     ],
     "architecture": {
@@ -13,8 +12,8 @@
             "hash": "7ed0c787a83841f8a56c92bf20489125969ea1104065f1ed24294f75f6c9ffcc"
         },
         "arm64": {
-            "url": "https://github.com/ForkPrince/vicinae/releases/download/v0.31.2/vicinae-arm64-portable.zip",
-            "hash": "1b66119c883ab65237508d92ee08133a15b29830a282dff6e6120785ddaf7dc2"
+            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.2/vicinae-arm64-portable.zip",
+            "hash": "fe87bd2e06fa4545bb23bda1ede6767f4a9b684797c0e80df06ff93043691800"
         }
     },
     "bin": [
@@ -36,11 +35,7 @@
                 "url": "https://github.com/vicinaehq/vicinae/releases/download/v$version/vicinae-x64-portable.zip"
             },
             "arm64": {
-                "url": "https://github.com/ForkPrince/vicinae/releases/download/v$version/vicinae-arm64-portable.zip",
-                "hash": {
-                    "url": "https://github.com/ForkPrince/vicinae/releases/download/v$version/SHA256SUMS",
-                    "regex": "(?m)^([a-fA-F0-9]{64})[\\x20]+[*]?vicinae-arm64-portable\\.zip"
-                }
+                "url": "https://github.com/vicinaehq/vicinae/releases/download/v$version/vicinae-arm64-portable.zip"
             }
         }
     }
