@@ -1,5 +1,5 @@
 {
-    "version": "2.0.34",
+    "version": "2.0.35",
     "description": "AutoHotkey - macro-creation and automation-oriented scripting utility for Windows",
     "homepage": "https://autohotkey.com/",
     "license": "GPL-2.0-only",
@@ -9,13 +9,13 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34.zip",
-            "hash": "a7e5459aff855adb13a82243921c3d19ac773f2b531ce0bcb0eeacd82e20ee41",
+            "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35.zip",
+            "hash": "d7f5b40cfadcdab20cf3f1534d0a27bc7cc1a269731e4c4dad8525ca018f1e45",
             "bin": "AutoHotkey64.exe"
         },
         "arm64": {
-            "url": "https://github.com/ForkPrince/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34_arm64.zip",
-            "hash": "b5423ed0dc5117918af2add4b408f3575eab08ee9bd7279e0a5b9c0a8437bc65",
+            "url": "https://github.com/ForkPrince/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35_arm64.zip",
+            "hash": "5aa9fce1705713f25545a75026ccc20bddcd56d03f3ae1b48d892a94becf3bdc",
             "bin": "AutoHotkeyARM64.exe"
         }
     },
