@@ -1,19 +1,17 @@
 {
-    "version": "0.31.2",
+    "version": "0.31.3",
     "description": "A focused launcher for your desktop - native, fast, extensible",
     "homepage": "https://vicinae.com",
     "license": "GPL-3.0-only",
-    "notes": [
-        "Extensions need a Node.js runtime, which Vicinae downloads from nodejs.org on first use into %LOCALAPPDATA%\\vicinae\\data\\node."
-    ],
+    "notes": "Extensions need a Node.js runtime, which Vicinae downloads from nodejs.org on first use into %LOCALAPPDATA%\\vicinae\\data\\node.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.2/vicinae-x64-portable.zip",
-            "hash": "7ed0c787a83841f8a56c92bf20489125969ea1104065f1ed24294f75f6c9ffcc"
+            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.3/vicinae-x64-portable.zip",
+            "hash": "8985c86d4096b9850e410b830e8a4f31fd6620c0fbf30879b57cd8c82f7a4959"
         },
         "arm64": {
-            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.2/vicinae-arm64-portable.zip",
-            "hash": "fe87bd2e06fa4545bb23bda1ede6767f4a9b684797c0e80df06ff93043691800"
+            "url": "https://github.com/vicinaehq/vicinae/releases/download/v0.31.3/vicinae-arm64-portable.zip",
+            "hash": "81e8bb8d34ef630d77bab06e22ada588b497b3f2cc469363aa49b433b521d31a"
         }
     },
     "bin": [
