@@ -1,10 +1,10 @@
 {
-    "version": "2026.1228.173155",
+    "version": "2026.1228.220037",
     "description": "Fluxer",
     "homepage": "https://fluxer.app",
     "license": "AGPLv3",
-    "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/2026.1228.173155/portable#/Fluxer-2026.1228.173155-portable-win-x64.zip",
-    "hash": "6ad81c9b790912d8336dfa3cfd11238786c585078c6fed673174d440d97a06f9",
+    "url": "https://pkgs.fluxer.com/desktop/stable/win32/x64/2026.1228.220037/portable#/Fluxer-2026.1228.220037-portable-win-x64.zip",
+    "hash": "641c1276f46cdbe762873a687e199892bad61d733321fae4addc03034b633ac3",
     "bin": "Fluxer.exe",
     "shortcuts": [
         [
